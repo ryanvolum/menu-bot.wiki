@@ -1,6 +1,6 @@
 - English
     - [Node](https://github.com/ryanvolum/menu-bot/wiki/Node-Menu-Bot-Wiki)
     - [C#](https://github.com/ryanvolum/menu-bot/wiki/C%23-Menu-Bot-Wiki)
-- Japanese
+- 日本語
     - [Node](https://github.com/ryanvolum/menu-bot/wiki/Node-Menu-Bot-Wiki-JP)
     - [C#](https://github.com/ryanvolum/menu-bot/wiki/C%23-Menu-Bot-Wiki-JP)
