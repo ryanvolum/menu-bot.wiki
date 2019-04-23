@@ -19,7 +19,7 @@ This article will walk you through the deployment process to deploy your bot to 
 1. On the Azure Portal, click on the green `+ Create a resource` sign
 1. In the search bar type `Bot Channels Registation` and create a new service.
 ![Azure Blade Navbar](https://github.com/ryanvolum/menu-bot/blob/master/wiki_assets/three.png)
-1. Fill in all the details, make sure to create a new Microsoft App Id and Password. Make sure to save the App Id and Password in your `.env` or `appsettings.json` files.
+1. Fill in all the details, make sure to create a new Microsoft App Id and Password. Make sure to save the App Id and Password in your `.bot` or `.env` or `appsettings.json` files.
 
 ## 4. Setup a git repository
 Create a git repository using your favourite git source control provider.
