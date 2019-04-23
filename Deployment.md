@@ -40,7 +40,5 @@ Note that if you're using `.bot` file then you will have to add/update the `botF
 
 1. Click on `Settings` and update the `Messaging endpoint` with `https://<your-web-app-name>.azurewebsites.net/api/messages`.
 
-![Azure Blade Navbar](https://github.com/ryanvolum/menu-bot/blob/master/wiki_assets/five.png)
-
 ## 8. Test your deployed bot
 Wait for a few seconds after a succesful deployment and optionally restart your Web App to clear any cache. Go back to your Bot Channels Registation service blade and test using the Web Chat provided in the Azure portal or using the emulator on your machine.
