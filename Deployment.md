@@ -21,6 +21,8 @@ This article will walk you through the deployment process to deploy your bot to 
 ![Azure Blade Navbar](https://github.com/ryanvolum/menu-bot/blob/master/wiki_assets/three.png)
 1. Fill in all the details, make sure to create a new Microsoft App Id and Password. Make sure to save the App Id and Password in your `.bot` or `.env` or `appsettings.json` files.
 
+![Azure Blade Navbar](https://github.com/ryanvolum/menu-bot/blob/master/wiki_assets/four.png)
+
 ## 4. Setup a git repository
 Create a git repository using your favourite git source control provider.
 
@@ -33,14 +35,12 @@ Now, you need to connect your git repository with Azure App Services. Follow [th
 1. Click on `App Settings` and update all your app settings with your credentials.
 Note that if you're using `.bot` file then you will have to add/update the `botFilePath` and `botFileSecret`.
 
-![Azure Blade Navbar](https://github.com/ryanvolum/menu-bot/blob/master/wiki_assets/four.png)
-
-## 6. Connect to Bot Channels Registation
+## 7. Connect to Bot Channels Registation
 1. Navigate to your Bot Channels Registation service from `3. Azure - Create a new Bot Channels Registation Service` that you created earlier.
 
 1. Click on `Settings` and update the `Messaging endpoint` with `https://<your-web-app-name>.azurewebsites.net/api/messages`.
 
 ![Azure Blade Navbar](https://github.com/ryanvolum/menu-bot/blob/master/wiki_assets/five.png)
 
-## 7. Test your deployed bot
+## 8. Test your deployed bot
 Wait for a few seconds after a succesful deployment and optionally restart your Web App to clear any cache. Go back to your Bot Channels Registation service blade and test using the Web Chat provided in the Azure portal or using the emulator on your machine.
