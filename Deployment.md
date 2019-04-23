@@ -31,6 +31,7 @@ Now, you need to connect your git repository with Azure App Services. Follow [th
 1. Navigate to the new Web App from `2. Azure - Create a new Web App` that you created earlier.
 
 1. Click on `App Settings` and update all your app settings with your credentials.
+Note that if you're using `.bot` file then you will have to add/update the `botFilePath` and `botFileSecret`.
 
 ![Azure Blade Navbar](https://github.com/ryanvolum/menu-bot/blob/master/wiki_assets/four.png)
 
